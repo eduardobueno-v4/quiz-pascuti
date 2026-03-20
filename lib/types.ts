@@ -8,6 +8,17 @@ export interface Lead {
   createdAt: string;
 }
 
+export interface QuizResult {
+  id: string;
+  leadId?: string;
+  scoreGeral: number;
+  classificacao: string;
+  descriptorBonus: number;
+  createdAt: string;
+  answersJson?: string;
+  atributoScoresJson?: string;
+}
+
 export interface QuizAnswer {
   saborIntensity: number;
   saborDescriptors: string[];
